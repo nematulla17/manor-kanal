@@ -41,7 +41,7 @@ var url='https://t.me/manorpremium_arenda',sent=false,gone=false;
 function lead(){if(sent)return;sent=true;try{fbq('track','Lead',{content_name:'tg_kanal'},{eventID:'tg_'+Date.now()+'_'+Math.random().toString(36).slice(2,8)})}catch(_){}}
 function go(){if(gone)return;gone=true;window.location.replace(url)}
 lead();
-setTimeout(go,700);
+setTimeout(go,3500);
 document.getElementById('go').addEventListener('click',function(){lead()});
 })();
 </script>
